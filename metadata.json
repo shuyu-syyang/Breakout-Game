@@ -1,6 +1,0 @@
-{
-  "name": "經典打磚塊冒險",
-  "description": "一個使用 React 和 Canvas 建立的高效能打磚塊遊戲，具有流暢的動畫與碰撞偵測。",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}
